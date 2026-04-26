@@ -1,0 +1,772 @@
+=== PAGE 1 ===
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+TRANSFORMING INDONESIA’S AGRI -FOOD SYSTEM 
+(P175446)  
+COMPLETION REPORT  
+ 
+ Public Disclosure Authorized
+Public Disclosure Authorized
+Public Disclosure Authorized
+Public Disclosure Authorized
+
+=== PAGE 2 ===
+LIST OF ACRONYMS 
+ASA  Advisory Services and Analytics 
+BULOG  State Logistics Agency 
+CAP  Common Agricultural Policy 
+CMEA  Coordinating Ministry for Economic Affairs 
+CMMAI  Coordinating Ministry for Maritime Affairs and Investment 
+DBT  Direct Benefit Transfer 
+EU  European Union 
+FAO-MAFAP FAO Monitoring and Analyzing Food and Agricultural Policies 
+FCI  Finance, Competitive & Innovation 
+FGD  Focus Group Discussion 
+FSSD  Food System Summits Dialogue 
+G2G  Government-to-Government 
+G2P              Government to People 
+GDP  Growth Domestic Product 
+ICARE  Agriculture Value Chain Development (project) 
+IEP  Indonesia Economic Prospects  
+IFPRI  International Food Policy Research Institute 
+KUR  People’s Business Credit 
+MoA  Ministry of Agriculture 
+MoEF  Ministry of Environment and Forestry 
+MoF  Ministry of Finance 
+MoH  Ministry of Health 
+MoPWPH Ministry of Public Works and Public Housing 
+MoT  Ministry of Trade 
+MoU  Memorandum of Understanding 
+MSME  Micro, Small, and Medium Enterprise 
+M&E  Monitoring and Evaluation 
+NFA  National Food Agency 
+NGO  Non-governmental Organization 
+OECD  Organization for Economic Co-operation Development 
+PEFS  Public Expenditure for Food Security 
+PIU  Project Implementation Unit 
+PMU  Project Management Unit 
+PMO  Project Management Office 
+R&D  Research and development 
+SOE  State-Owned Enterprise 
+TA  Technical Assistance 
+YOY  Year-on-Year 
+ 
+  
+=== PAGE 3 ===
+ 
+CONTEXT AND BACKGROUND  
+Indonesia is undergoing an economic transformation that offers opportunities for a green and resilient 
+rural sector growth.  About 43 percent 1 of Indonesia’s population reside in rural areas and close 29 
+percent2 of the Indonesian workforce wor k in the agricultural sector.  Primary agricultural production 3 
+accounted for 1 2.44 percent of Gross Domestic Product ( GDP) in 2022. While the process of structural 
+transformation will lead to the share of primary agriculture in national GDP and employment to decline 
+over time, a modernizing food system —comprising farmers, service providers, food manufacturers, and 
+distribution companies—has much to contribute to Indonesia’s higher -level development objectives. A 
+rapidly expanding middle class and growing export markets is increasing demand for a more diverse range 
+of food—including for sustainably-produced commodities—providing opportunities for Indonesia’s agri-
+food system to grow, improving farmer welfare and enhancing the country’s nutritional status in the 
+process. Digital agriculture technologies and the emergence of next generation agri-entrepreneurs within 
+the country could accelerate this process.  
+Indonesia’s agri-food sector has made significant advances in the past few decades; however, it is facing 
+evolving and more complex challenges as it transitions to a modern food system. It has greatly expanded 
+food production, achieved  self-sufficiency in and stabilized the price of rice, and significantly reduced 
+under-nutrition. Nevertheless, as Indonesia aspires to become a high -income country by 2045, the 
+following key challenges would need to be addressed  for the country’s agri-food system to support this 
+transition: i) farmer incomes are too low; ii) agricultural productivity growth is slowing down; iii) healthy 
+diets are not affordable enough; iv) the agri-food system is not sustainable; and v) the agri-food system is 
+increasingly vulnerable to risks and shocks. 
+Going forward, there is room to re -orient Indonesia’s current agricultural policies and public support 
+regime that undercuts the sector’s competitiveness and is inadequate to respond to the evolving 
+challenges the sector is facing.  Although the 2012 Food Law defines food security comprehensively in 
+terms of availability, affordability and (nutritional) quality of food , to date, food security policies have 
+narrowly focused at improving availability —which is pursued largely through self -sufficiency policies . 
+Public support to agriculture 5 in Indonesia is one of the highest among emerging and Organization for 
+Economic Co-operation Development (OECD) economies —nevertheless the growth of agricultural GDP 
+and yields have stagnated in recent years. The bulk of Indonesia’s public support for agriculture have been 
+largely directed for fertilizer subsidies and irrigation, which largely benefits rice cultivation. However, 
+despite growing public support for agriculture since 2005, gains in rice yields have been modest6. Between 
+1961 and 1990, rice yields grew at an average annual rate of 3.2 percent; between 1991 and 2020, this 
+ 
+1 World Development Indicators, World Bank.  
+2 Statistics Indonesia (Badan Pusat Statistik), Government of Indonesia.  
+3 Primary agricultural production refers to the production of products of the soil and of stock farming, including harvesting, 
+milking and farmed animal production prior to slaughter, without performing any further operation changing the nature of such 
+products. 
+4 World Development Indicators, World Bank.  
+5 Agricultural support is defined as the annual monetary value of gross transfers to agriculture from consumers and taxpayers 
+arising from government policies that support agriculture, regardless of their objectives and economic impacts, measured as 
+percent of gross domestic product. This includes both market price support and budgetary transfers. 
+6 World Bank. 2020. Indonesia Economic Prospects, December 2020. 
+=== PAGE 4 ===
+rate was 0.6 percent 7 . Large spending for input subsidies is crowding out public investments  for 
+productivity drivers in agriculture. Investment in public goods (such as irrigation network, agricultural 
+research and development ( R&D), extension services, and rural infrastructure) was largely behind 
+Indonesia’s success in increasing agricultural p roductivity through the 1970s and up to the early 1990s 8.  
+However, major shifts in the current agri -food system trajectory are required to ensure it is on track to 
+achieve the key challenges mentioned above. To induce these shifts, critical reforms in cu rrent policies, 
+public expenditures, institutions, and incentive systems will be needed. 
+The objective of this Advisory Services and Analytics (ASA) is to assist the Government of Indonesia to 
+re-orient its agricultural policies and programs with the aim of making Indonesian agri -food system to 
+be more productive, inclusive and competitive, in the post COVID-19 scenario. Under this ASA, the World 
+Bank have had an active policy engagement over the past two years with multiple line ministries/agencies 
+of the Government of Indonesia  around three broad themes: i) re-thinking the country’s food security 
+framework; ii) re-purposing public support for agriculture and food security; as well as iii) leveraging digital 
+agriculture to accelerate the country’s agri-food transformation. The ASA comprised a set of activities and 
+related outputs including sector review and assessments; policy notes and presentations; technical 
+reports; hands-on (just-in-time) advice and technical assistance; as well as knowledge-sharing conferences 
+and training programs, which are structured under the following deliverables: 
+1. Technical Assistance (TA) on the food security framework 
+2. TA on re-purposing public expenditure in agriculture 
+3. Strategic planning for digitalization of agriculture (Phase I)  
+4. Strategic planning for digitalization of agriculture (Phase II) 
+5. Synthesis report – Elements of a strategic framework for the agri-food system  
+Notable activities include a presentation to President Joko Widodo on food security as well as engagement 
+on public expenditure for food secur ity (PEFS) tagging and tracking with the Ministry of Finance  (MoF), 
+fertilizer sector reform with the Coordinating Ministry of Economic Affairs (CMEA), the development of a 
+long-term vision for agri -food sector development with Ministry of National Develop ment 
+Planning/Bappenas, as well as accelerating the digital transformation of the agriculture sector with the 
+Ministry of Agriculture  (MoA), among others. The current engagement with Bappenas to support the 
+development of the Agriculture Vision 2045, in particular, provides a strategic entry-point to support the 
+Government of Indonesia in thinking through the policy shifts required to achieve objectives outlined the 
+new vision, building on work done with MoF, CMEA, and MoA. 
+This completion report provides a summary of the activities delivered under the ASA. 
+A. SUMMARY OF DELIVERABLES  
+1.TA ON THE FOOD SECURITY FRAMEWORK:  
+1.1 Review of the Food Security Framework in Indonesia Economic Prospects December 2020  
+(Delivered in December 2020 ). The review of the food secu rity framework has been published 
+and disseminated as Part B of the Indonesia Economic Prospects (IEP) December 2020. Key 
+findings were presented in a public virtual launch event on December 17, 2020. 
+1.2 Policy Dialogue and Workshop on Indonesia’s Food Security Framework (Delivered in June 
+2021). Responding to the request from the MoF for a technical assistance on food security in 
+ 
+7 World Bank staff estimates based on FAOSTAT data. 
+8 World Bank. 2010. Agriculture Public Expenditure Review. 
+=== PAGE 5 ===
+August 2020, the task team had provided support to the MoF Food Security Task Force to identify 
+options for financing and implementing the food security agenda in Indonesia. Phase I support 
+included just -in-time technical assistance to inform 2021 agriculture budget deliberations 
+between November and December 2020 (as part of Deli verable 2, see below) as well as a more 
+expanded policy dialogue and workshop on food security between February and June 2021 (as 
+part of Deliverable 1). The policy dialogue focused on assessing the current state of food security 
+in Indonesia as well as id entifying potential reform pathways for the fertilizer subsidy, State 
+Logistics Agency (BULOG), non-tariff measures (NTM) for agri-food trade, and food estates. To be 
+more agile in responding to MoF needs, the analysis was structured as a presentation inst ead of 
+a traditional policy note. Preliminary results were presented in an inter -ministerial food security 
+workshop/Focus Group Discussion (FGD) led by MoF (May 19, 2021) which sought to confirm 
+findings and refine recommendations. The virtual FGD was attended by 278 participants, including 
+representatives from the MoF, CMEA, Coordinating Ministry of Maritime Affairs and Investment, 
+Bappenas, MoA, Ministry of Trade (MoT), Ministry of Public Works and Public Housing (MoPWPH), 
+Ministry of Environment and Fore stry (MoEF), Ministry of Defense, Ministry of State -Owned 
+Enterprises (MoSOEs), and BULOG. The final results were presented virtually to the Vice Minister 
+of Finance (June 21, 2021), who assigned the Food Security Task Force to conduct follow -up 
+analytical work to contextualize and operationalize the recommendations for MoF. 
+Recommendations on the fertilizer subsidy were publicly presented by the Minister of Finance as 
+part of Her Excellency’s Keynote Remarks for the 15 th Sadli Lecture on May 25, 2021, while 
+recommendations on food estates were adopted in the 2022 Financial Note to inform the policy 
+direction on food estates. 
+2. TA ON RE -PURPOSING PUBLIC EXPENDITURE IN AGRICULTURE:  
+2.1 Just-in-time technical assistance to the Ministry of Finance to inform 2021 budget deliberations 
+(Delivered in December 2020 ). The task team supported the MoF Task Force in reviewing and 
+providing recommendations for the Draft 2021 Budget on Agriculture in November 2020. The 
+review provided an overview of key issues in the agriculture and food sectoras well as offering a 
+framework for budgetary analysis. Recommendations were provided to improve the allocative 
+efficiency of the agriculture budget, particularly on the fertilizer subsidy, seed subsidy, as well as 
+spending for irrigation, R&D, and agricultural extension services. A deep -dive into potential 
+fertilizer subsidy reform pathways was conducted in December 2020. The work reviewed 
+Indonesia’s existing fertilizer subsidy mechanism and spending  as well as relevant international 
+experience to identify key action points and budget considerations for a transition program using 
+the Kartu Tani/Farmers’ Card e-voucher system. 
+2.2 Just-in-time technical assistance to the Ministry of Finance to inform 2022 -2024 planning and 
+budget (Delivered in June 2022). Following from Phase I work completed in June 2021, the task 
+team has continued to provide TA to the Ministry of Finance Food Security Task Force in improving 
+efficiency, value for money, and impact of pub lic sector programs and instruments in food 
+security. The COVID -19 spike in July coupled with institutional restructuring within MoF had 
+slowed down the dialogue mid-2021, leading to slight delays in starting Phase II work, which was 
+resumed in the end of 2022 after the task team received confirmation from MoF to continue the 
+TA under Phase II. This activity identified priority action points to inform the 2023 budget for 
+agriculture and food security and included a desk review on the fertilizer subsidy as well as on the 
+relevance and role of BULOG in a changing food security landscape.  
+=== PAGE 6 ===
+2.3 Re-purposing public expenditure – strategies and options (Delivered in December 2022, with 
+potential workshop planned for June 2023). The Phase II TA to the MoF Food Security Task Force 
+also included a budget tagging, tracking, and analysis of PEFS using 2017-2021 public expenditure 
+data, which will enable more in -depth analysis on spending efficiency and effectiveness in the 
+future. Preliminary tagging has been completed in April 2022. A Technical Note summarizing key 
+findings from the work has been delivered to the MoF in December 2022. The MoF Food Security 
+Task Force have indicated their interest to adopt the methodology to tag and track food security 
+expenditure for their internal purposes and requested support to organize a training workshop to 
+develop the capacity of MoF staff to independently apply the methodology. MoF also requested 
+support in disseminating and verifying the tagging results to relevant key ministries, such as MoA, 
+Ministry of Marine Affairs and Fishery, and MoPWPH. These workshops are planned for June 
+2023. 
+2.4 Food Security Briefing Note for the President of the Republic of Indonesia  (Delivered in April 
+2022, and presented in July 2022). The Russian invasion of Ukraine created rippling effects 
+throughout the global economy, including raising food, fuel, and fertilizer prices around the world. 
+A combination of domestic factors also pushed agricultural production costs (by 5.7 percent year-
+on-year (yoy) in October 2022) and food prices (with food inflation peaking in July 2022 at 10.3 
+percent) upwards within the country, placing food security high on the government’s agenda 
+throughout 2022. This led to high-level requests from the government, including from the office 
+of President Joko Widodo, for a briefing on food security . The comprehensive analytics on the 
+food security framework and public sector support policies under Phases I (2021) and II (2022) of 
+the TA to the  MoF Food Security Task Force , have greatly informed key messages in the Food 
+Security Briefing Note to President Joko Widodo. The note underscored the importance of tailor 
+policy response by food commodities, which have different price trends and different exposure 
+to international shocks  as well as proposed the following  actions in the short -term: i) leverage 
+G20 Presidency to call for open and unrestricted trade to keep food moving for global food 
+security; ii) remove import tariffs and quantity restrictions that keep domestic prices high; iii) 
+deploy targeted fiscal support (cash/income transfers) to vulnerable people to offset rising cost 
+of food; iv) diversify import suppliers for key commodities (wheat and fertilizers) ; and v)  avoid 
+price controls/direct market interventions which constrain private investments and impose major 
+hidden costs. The note also highlighted four critical shifts needed to enhance food security in the 
+medium- to longer-term, namely i) increasing farmer incomes through greater value-addition and 
+improved profitability; ii) reducing food prices through increasing productivity and lowering trade 
+barriers; iii) increasing nutrition through diversifying domestic production and quality of nutritious 
+foods; and iv) enhancing sustainability through the “greening of agriculture” (reducing emissions 
+and carbon footprint) . The note was shared with the Office of the President in April 2022, and 
+presented by the World Bank senior management to the President in July 2022.  The note was 
+further circulated by the Office of the President to line ministries and agencies relevant for food 
+security. 
+2.5 Internal briefing notes on Food Estates , National Food Agency , and Fertilizer Subsidy  
+Repurposing. Three internal briefing notes were prepared on Food Estates (December 2021), the 
+National Food Agency (May 2022), and Fertilizer Subsidy Repurposing (May 2023) to summarize 
+and assess recent developments and government actions on these topics , to brief World Bank 
+management and inform ongoing World Bank policy dialogues with the Government of Indonesia. 
+2.6 Government-to-Government Exchange on Bangladesh Modern Food Storage Facilities Project 
+(Delivered in November 2022). The World Bank convened a Government-to-Government (G2G) 
+=== PAGE 7 ===
+knowledge exchange between the Government of Indonesia National Food Agency (NFA) , 
+Government of Bangladesh Directorate General of Food, and International Food Policy Research 
+Institute ( IFPRI) on the Bangladesh Modern Food S torage Facilities . More specifically, the 
+discussion touched upon key investments needed to modernize Bangladesh’ grain storage 
+infrastructure and the policy analytics undertaken as part of the project, including on  rice price 
+stabilization options , rice f ortification framework, incentivizing private sector investment s in 
+modern storage facilities, and strengthening government capacities in formulating and 
+implementing food policies. From the Government of Indonesia side, the discussion was attended 
+by the Director for Food Distribution and Reserves and her staff, as well as representatives from 
+the Bureau of Planning, Cooperation, and External Affairs. 
+2.7 Advisory note on Agriculture People’s Business Credit  (Delivered in November 2022). At the 
+request of the Minister of Agriculture, the task team, together with the Finance, Competitiveness 
+& Innovation ( FCI) GP prepared an advisor y note assessing the performance, gaps, and 
+opportunities for the Agriculture People’s Business Credit ( KUR) subsidized credit scheme . The 
+work builds on an earlier  assessment done by the FCI GP  on the overall KUR program , which 
+suggests t hat KUR loans are largely used for their intended p urpose of helping firms access 
+working capital, invest, and potentially grow, and that KUR provides additionality on the extensive 
+margin, by helping borrowers access finance for the first time —enabling them to build 
+relationship with financial institution s and potentially help establish credit history. 
+Implementation experience so far suggests three key areas for improvement of the KUR program: 
+graduation, collateral, and interest rate subsidy. Meanwhile, Agriculture KUR  targets farmers and 
+agribusiness micro, small, and medium enterprises (MSMEs) and is a major source of formal credit 
+for smallholder farmers, who traditionally rely on informal sources of credit. Adjustments to KUR 
+credit terms over the years, such as the introduction of grace periods and post-harvest payments, 
+have made it more flexible for agriculture as it considers seasonality of production and gestation 
+periods for tree crops.  The KUR program could be a potential instrument to support the 
+government’s food security and agrifood system transformation goals, priorities and policies.  
+However, evidence on the impact of Agriculture KUR at the macro- and farm-levels on agricultural 
+development is scarce, highlighting the need to conduct further assessments before conclusions 
+on impact are drawn  (i.e., evaluating the extent KUR has contributed to food security goals ), as 
+well as to identify opportunities for KUR  to support three critical shifts for agri -food system 
+transformation: i) enabling market -oriented diversification in agriculture; ii) promoting climate 
+smart investments; and iii) transitioning out of heavily subsidized to more commercial-term loans. 
+2.8 Food Security Box  for Indonesia Economic ProspectsDecember 2022 and Rice Price Technical 
+Note (Delivered in December 2022 toJanuary 2023). The task team had contributed a Box for the 
+Indonesia Economic Prospects (IEP) December 2022 on managing short- and longer-term risks to 
+food prices and food security in Indonesia.  A particular statement  regarding rice prices in 
+Indonesia being consistently higher compared to comparable regional peers over the past decade 
+had drawn widespread attention from the media, and consequently from high-level government 
+officials from CMEA and MoA, among others. A technical note on the rice price methodology and 
+potential drivers for the high prices was prepared to respond to government inquiries regarding 
+the issue. 
+2.9 Food System Dialogue – Aligning Sustainable Landscape Management Outcomes with ‘Protect 
+and Restore Natural Resources’ (Delivered in October 4, 2022). The Government of Indonesia 
+has made bold commitments to the UN Food Systems Summit by implementing all the principles 
+and process of the Food System Summits Dialogue (FSSD). TBappenas has been registered as the 
+=== PAGE 8 ===
+National Convenor to prepare, organize and implement FSSD in Indonesia. B appenas had 
+organized several na tional and sub -national food systems summit dialogues in Indonesia 9 . 
+Following up on the national food systems dialogue, the World Bank  supported Bappenas in 
+organizing a multi -stakeholder roundtable on the specific priority area of ‘ Protect and restore 
+natural resources’. Indonesia FSSD highlighted following three g ame-changing solutions on this 
+priority area: i) strengthening land use planning policy to reduce agricultural land conversion; ii) 
+promoting sustainable agriculture practices, agroecology and conservation agriculture; and; iii) 
+promoting integrated farming and circular economic model s. The objective of the dialogue  was 
+to facilitate exchange of ideas around key barriers, opportunities, and actions to scale-up each of 
+these three  priority game -changing solutions in Indonesia.  The discussion was co -chaired by 
+Bappenas and the World Bank, and was attended by 37 participants from 16 institutions, including 
+government agencies (Bappenas, NFA, and MoEF), development partners (DFAT, GIZ, USAID, FAO, 
+WFP, UNDP, and JICA), think tanks and research institutes (WRI, CIFOR, and CIRAD), civil society 
+organizations (HIVOS and WAIBI), and private sector associations (PISAgro). There were common 
+agreement among participants that the following interventions are much needed: i) harmonizing 
+regulations across sectors, ministries, and levels of government  related to land use and spatial 
+planning; ii) exploring the use of economic incentives for local governments, smallholder farmers, 
+and private sector to promote sustainable agricultural approaches; iii) strengthening agricultural 
+research, innovation and extension systems and crowding in private sector to promote adoption 
+of climate-smart technologies by farmers, to sustainably enhance yields, resilience, and income; 
+and iv) strengthening data and monitoring and evaluation ( M&E) systems to track and evaluate 
+progress towards reaching objectives, and gather evidence to support the replication and scaling-
+up of successful initiatives. 
+3. STRATEGIC PLANNING FOR DIGITALIZATION OF AGRICULTURE (PHASE I)  – DELIVERED:  
+3.1 Enabling digital development by the Ministry of Agriculture. The task team delivered a TA to 
+MoA, in particular the International Cooperation Bureau and the Center for Agriculture Data and 
+Information, to support the MoA in identifying digital building blocks to support the digital 
+transformation of the agriculture sector in Indonesia. The TA comprised of the following: 
+3.2.1 Development of framework to support M inistry of Agriculture in facilitating the digital 
+transformation of the agriculture sector  (Delivered in July 2021 ). Following a series of 
+consultations with MoA and leading agri -tech and fin -tech s tartups (e.g., TaniHub, Crowde, 
+eFishery, Eragano, and ShopeePay), in July 2021, the task team developed and presented a 
+framework to help define the role of MoA in the development of the broader Indonesian digital 
+agriculture ecosystem, in partnership wit h other stakeholders including the private sector. The 
+presentation was attended by multiple MoA units including the International Cooperation Bureau, 
+Planning Bureau, Agriculture Data and Information Centre, and Indonesia Agency for Agricultural 
+Research and Development. However, institutional complexities and mandates have hindered the 
+MoA in adopting the framework. Follow-up work in Phase II would be needed to identify a suitable 
+ 
+9 Based on the dialogues, the  food systems transformation will be implemented on the basis of three approaches: 
+(i) comprehensive integration of cross-sectoral, issues and action areas of development, (ii) inclusiveness, through a 
+national platform that involves multi -stakeholders’ collaboration and partnership, and (iii) food systems 
+regionalization through promoting localization of food systems across Indonesia. The national and subnational food 
+systems dialogues have identified five priorities areas for the food systems transformation. They are: 1) End hunger, 
+improve diets, promote coastal and ocean -based food ; 2) Protect and restore natural resources ; 3) Inclusive 
+business; 4) Resilient and local food systems; and 5) Inclusive Governance. 
+=== PAGE 9 ===
+champion within MoA or broader Government of Indonesia  that would adopt a more facilitatory 
+role in the development of Indonesia’s digital agriculture ecosystem. 
+3.2.2 Government-to-Government exchange between M inistry of Agriculture and the 
+Government of Kenya (Delivered in August 2021). The purpose of the exchange, conducted on on 
+August 25, 2021, was to facilitate learning and transfer of knowledge on the institutional aspects 
+of digital agriculture transformation, particularly to share the experience of the Government of 
+Kenya in estab lishing the Agriculture Transformation Office and developing the One Million 
+Farmers Big Data Platform. The exchange included presentations from the World Bank Data -
+Driven Digital Agriculture unit; Ministry of Agriculture of the Republic of Indonesia; Kenya Ministry 
+of Agriculture, Livestock, Fisheries and Irrigation;  Kenya Agricultural and Livestock Research 
+Organization (KALRO); as well as a panel comprising of representatives from Kenyan sub-national 
+governments and agri-tech startups. The exchange was a ttended by 194 participants from both 
+countries. From the Indonesian side, participants comprised of MoA staff from multiple units, as 
+well as representatives of provincial governments, millennial farmers, and private sector. 
+3.2 Scoping an Agriculture Innovation System. In lieu of the originally planned scoping study, the task 
+team decided to build on the comprehensive review conducted by MercyCorps on the landscape 
+of the digital agriculture ecosystem in Indonesia and adopt a more action -oriented approach in 
+facilitating the development of public -private partnerships to support the organic development 
+of an agriculture innovation ecosystem. This was pursued through the facilitation of dialogues, 
+partnerships, and exchanges between the public and private sector s and the organization of a 
+digital agriculture hackathon.  
+3.2.1 Facilitation of dialogues, partnerships, and exchanges on digital agriculture (Delivered 
+throughout 2021) . In 2021, the task team facilitated several dialogues, partnerships, and 
+exchanges on digital agriculture, some of which had been organized as a public webinar. These 
+include the following: 
+• Pinduoduo: Sharing Experience on e-Commerce for Agriculture (Delivered on January 
+12, 2021). The task team facilitated a knowledge exchange between Pinduodu o (e-
+commerce platform from China), MoA, Agrindotrade (e -commerce platform 
+initiated by MoA), and Indonesian millennial farmers. The focus of the exchange was 
+to learn from Pinduoduo’s experience in harnessing the power of e -commerce 
+platforms to shorten t he supply chain and improving farmer income, as well as to 
+encourage MoA and local stakeholders to stimulate growth in the domestic markets 
+with local tech unicorns. The exchange was attended by 43 participants. 
+• Development of Memorandum of Understanding (MoU) between the Ministry of 
+Agriculture and Microsoft (signed on February 17, 2021). The task team facilitated a 
+series of discussions between MoA and Microsoft which culminated in the 
+development of a MoU between the two parties to strengthen the country’s digital 
+agriculture ecosystem. The partnership aims to deliver technology solutions that will 
+help increase farmer income using breakthrough, cloud -based technologies, 
+machine learning, and advanced analytics to improve the distribution of information 
+towards higher efficiency and productivity along agricultural value chains. The scope 
+of partnership is expected to include the development of collaborative platforms, 
+the capture and integration of agricultural datasets such as yields, weath er data, 
+market demand and prices, as well as the development of machine learning models 
+based on these data to inform decision-making. 
+=== PAGE 10 ===
+• Dialogue between the Ministry of Agriculture and Digital Green (Delivered on August 
+23, 2021).  The task team facilitated  a dialogue between international non -
+governmental organization (NGO) Digital Green and MoA, to showcase FarmStack—
+an open -source data -sharing protocol developed by Digital Green to enable the 
+exchange of farm data between stakeholders in the agriculture s ector (e.g., 
+policymakers, research organizations, universities, private sector, and NGOs) while 
+maintaining data security and data sovereignty for farmers. MoA in turn shared their 
+vision for the Agriculture War Room to serve as a big data platform. The d ialogue 
+was attended by 9 participants from MoA (Agricultural Data and Information Centre 
+and International Cooperation Bureau), Digital Green, and the World Bank. 
+• Government-AgriTech Roundtable (Delivered on October 21, 2021) . Held in 
+partnership with Plu g and Play,  the purpose of the webinar was to highlight the 
+importance of public-private partnerships in accelerating the adoption of disruptive 
+digital technologies in agriculture. The roundtable served as a discussion platform 
+between the government (Bap penas, MoA, and West Java Provincial Government) 
+and agri-tech entrepreneurs in Indonesia (Crowde, Sayurbox, Koltiva, Eden Farm, 
+and Segari), to explore how the government and agri -tech start -ups could work 
+together, in their respective roles, to promote t he adoption of technologies that 
+would benefit Indonesian farmers. The webinar was attended by 143 participants 
+(excluding panelists). 
+• Agriculture Solutions Showcase: Empowering Smallholder Farmers  Webinar 
+(Delivered on October 22, 2021). Organized in partnership with GIZ and Plug and Play, 
+the aim of the webinar was to facilitate exchange and encourage collaboration 
+between global digital solution providers in agriculture and the Indonesian tech and 
+data community. The webinar featured digital agriculture solutions from Latin 
+America (Croppie from Producers Direct in Colombia), South Asia (Aeloi 
+Technologies in Nepal), and Africa (Agripath from Farmbetter in Burkina Faso, 
+Uganda, and Tanzania) and how their technologies are helping to improve 
+smallholder farmer livelihoods through better access to agri -advisory service and 
+finance, as well as improving their climate resilience. The webinar also demonstrated 
+an application of a data-sharing protocol, resulting from the collaboration between 
+international digital solutions provider FarmStack and Indonesian agri-tech start-up 
+EdenFarm. The webinar was attended by 161 participants (excluding panelists). 
+3.2.2 Cultivhacktion: Indonesia Digital Agriculture Hackathon (Delivered in September 2021 to 
+January 2022). In September – November 2021, The World Bank Group, together with 10 strategic 
+partners (GIZ, Microsoft, TaniHub, FAO, Data Science Indonesia, Grow Asia, Plug and Play, IPB 
+University, MDI Ventures, and Planet) supported by MoA and the West Java Provincial 
+Government co-organized a digital agriculture hackathon. The purpose of the hackathon was to 
+crowdsource solutions to help solve key issues in Indonesia agriculture sector and demonstrate 
+the potential for public -private partnerships in the space. The virtual ope ning ceremony, which 
+featured opening remarks from Minister of Agriculture, Governor of West Java, and the World 
+Bank Country Director for Indonesia and Timor-Leste, among others, was attended by over 1,385 
+participants and received 44 media coverage. The hackathon received 30 submissions, which 
+covered a diverse range of digital solutions as well as value chains. Ten teams proceeded to the 
+next round and received mentoring support in agriculture, business development, and technology 
+by subject matter experts to refine their solutions, before being narrowed down to the final three. 
+=== PAGE 11 ===
+The three winners were announced during the Closing Ceremony on November 10, 2021; they 
+are Neurafarm (AI -powered crop protection and management platform), PemPem (a mobile 
+supply chain management software for informal micro-enterprises in commodity supply chains), 
+and Teman Pasar (a platform to enable purchase from the nearest traditional market). The Top 
+10 teams participated in a post -hackathon bootcamp organized by IPB Universi ty in December 
+2021, while the Top 3 teams were invited to showcase their solutions in the “Digital Ag Series - 
+Indonesia Hackathon: Harvesting Technological Solutions to Accelerate the Digital Transformation 
+of Agriculture Ecosystem” webinar organized by the World Bank Data -Driven Digital Agriculture 
+Team on January 27, 2022. The Top 10 teams will be invited to test their solutions in the 
+Agriculture Value Chain Project (ICARE) locations.  
+4. STRATEGIC PLANNING FOR DIGITALIZATION OF AGRICULTURE (PHASE II)  – ON TRACK:   
+Additional funding from ABIP (USD 200K) was received for the following activities: 
+4.1 Technical Note 1: International Experience on Direct Benefit Transfer s (DBT)10 for Agriculture 
+(to be delivered in June 2023). The technical note initially planned to focus specifically on digital 
+farmer registries, however the task team decided to broaden the scope to cover international 
+experience on direct benefit transfers to agriculture to become more responsive to  the 
+Government of Indonesia’s current effort to shift its fertilizer subsidy scheme to a direct subsidy 
+to farmers . A desk review was undertaken to explore in more depth India’s experience in 
+delivering direct benefit transfer (DBT) schemes to farmers as well as the European Union (EU)’s 
+DBT scheme under the  Common Agricultural Policy (CAP) . The note covers (i) the  general 
+rationale, limitations, and risks  for DBT; (ii) the  context, main features, key digital elements, 
+enabling envir onment, costs, and lessons learned from the India and EU experience; and (iii) 
+implications for Indonesia ’s direct subsidy to farmer s scheme . The note is expected to be 
+completed in early June 2023  and will complement a parallel study conducted by the MoF, 
+supported by GIZ, which seeks to assess the readiness of four provinces for the direct subsidy to 
+farmers scheme.  
+4.2 Technical Note 2: Harnessing Digital Technologies for More Inclusive Agricultural Development 
+(to be delivered in May 2023) . The objective of this assessment was to complement existing 
+landscape analys es of the digital agriculture ecosystem in Indonesia, which typically adopt a 
+supply-side view, by taking a bottom-up perspective of farmer experience in digital technologies 
+in three selected Agriculture Value Chain Development ( ICARE) project locations to inform the 
+project’s interventions related to digital agriculture. The rapid assessment  was conducted  in 
+January 2023, focusing on three or the nine  ICARE locations, namely  Garut District, West Java; 
+Sambas District, West Kalimantan; and Kolaka Timur  District, Southeast Sulawesi. The locations 
+were selected to represent locations with high, medium, and low levels of digital penetration. The 
+assessment adopted a qualitative approach to better understand the farmer experience in using 
+digital technologies: the types of technologies used, how these technologies were accessed and 
+for what purpose, challenges faced in accessing these te chnologies, and how these  may vary 
+depending on age, gender, and farming experience. Data was collected through a series of FGDs 
+with selected ICARE farmer beneficiaries, as well as in-depth interviews with champion farmers, 
+extension agents, local governments, and digital agriculture service providers. The objective of 
+the rapid assessment was not statistical representation , given the small sample size , rather to 
+have a general understanding of the context, current level, drivers, and challenges of digital 
+ 
+10 Direct Benefit Transfer (DBT) is a payment mechanism that allows for the direct transfer of cash or benefits from the 
+government to a beneficiaries' bank accounts. Direct cash transfer is one form of DBT, but not the only one. 
+=== PAGE 12 ===
+technology use by ICARE farmers to be taken into account in project implementation. Key findings 
+reveal that farmers need clear  andtangible evidence of the efficacy of new solutions and that 
+demonstrations are highly valued. Farmers often rely on close relatives and trusted peers for 
+knowledge and prefer simple solutions that facilitate two -way interaction and access to expert 
+opinions. Although they rarely use specific digital agricultural technology, they commonly use 
+messaging apps and social media to seek agriculture -related advice, exchange information, and 
+purchase products. Four distinct behavioral archetypes of farmers are identified in their approach 
+to digital t echnology: Determined Novice, Collaborative Expert, Hybrid Agriculturalist, and 
+Technologically Innovative. These four archetypes represent the varying levels of engagement and 
+expertise with technology and highlight the diverse needs and challenges faced by the farming 
+community. Consequently, the ICARE project should be sensitive to these different levels of 
+proficiency and needs and provide more tailored digital agriculture interventions from low - to 
+high-tech and explore opportunities to upgrade the skills of the farmers from one level to the 
+next. The preparation and development of the instruments for this assessment benefited from 
+the technical inputs of ICARE Project Management Unit (PMU) and Project Implementation Units 
+(PIUs) in the selected locations. Findings from this assessment w ere presented virtually to the 
+ICARE PMU and PIUs in all nine locations on May 4, 2023. The note is currently being finalized to 
+incorporate remaining feedback and will be delivered on May 31, 2023. 
+4.3 Learning Exchanges and Partnerships. Two knowledge exchange series on digital agriculture were 
+delivered, each targeting specific Government of Indonesia stakeholders, namely: 
+4.3.1 Digital Agriculture Ecosystem Building Blocks Knowledge Exchange . The digital 
+transformation of the agriculture sector will require a whole -of-government approach as it will 
+require the reorientation of public expenditures to support public investments in digital 
+infrastructure, realignment of policie s, and strong inter -ministerial coordination. However, 
+Government of Indonesia digital agriculture initiatives have so far been fragmented, due to a lack 
+of common platform. This virtual knowledge exchange series provided the opportunity for the 
+Government of Indonesia stakeholders across multiple ministries, such as Bappenas, CMEA, MoA, 
+and MoF to come together in a less formal setting  to learn from other parts of the government 
+who have earlier embarked on a digital transformation of their ministries and sectors, as well as 
+from other countries , to better understand the key building blocks needed to support sectoral 
+digital transformation and discuss how these lessons could be applied for agriculture . Topics 
+covered under this series include: 
+• Developing Strategic Partnerships to Support Health Technology Transformations  – 
+Lessons Learned from  Ministry of Health  (MoH)’s Satu Sehat  Platform 
+Implementation during the COVID-19 Pandemic (Delivered on January 16, 2023). The 
+session presented the experience of MoH in digitizing health service delivery during 
+the COVID-19 pandemic, which includes the deployment of the PeduliLindungi app 
+and SatuSehat Platform, as well as  the scaling-up of telemedicine services in 
+partnership with private sector health technology (health tech) players. The session 
+also highlighted the importance of i) having a clear digital transformation strategy 
+for the health sector and clear roles for the public and private sectors; ii) establishing 
+an appropriate  regulatory framework and  institutional structure to enable the 
+transformation through public-private partnerships, e.g., the development of data-
+sharing protocols and MoH Digital Transformation Office and the Health Innovation 
+Regulatory Sandbox; and iii) the integration and harmonization of data, systems, and 
+applications across healthcare facilities. This was followed by a World Bank 
+=== PAGE 13 ===
+presentation on Kenya’s experience’s applying a similar approach for agriculture, 
+namely the development of  the 1 Million Farmers Platform , which has enabled 
+partnerships with private agriculture technology providers to deliver services to 
+smallholders. The session was chaired by Bappenas  (Director for Food and 
+Agriculture), with speakers from MoH and the World Bank,  and attended by  
+representatives from CMEA, MoA, and MoF. 
+• Lessons Learned  from Pre -Employment Card Implementation  on Government-to-
+Person Transfers (Delivered on February 14, 2023). The Government of Indonesia is 
+in the process of shifting its long -standing fertilizer subsidy program —which is an 
+indirect subsidy, where payments are made to state-owned fertilizer producers—to 
+a digitally-enabled direct subsidy to farmers through the Digital Farmers’ Card (Kartu 
+Tani Digital) . Over the past few years, the G overnment of Indonesia has 
+implemented a number of Government to People (G2P) payment schemes, which 
+most recently includes the Pre-Employment Card (Kartu Prakerja) scheme11. A virtual 
+knowledge exchange was organized to extract the lessons from the Pre-Employment 
+Card implementation  to inform the design and implementation of the  Digital 
+Farmers’ Card scheme. The presentation was delivered by theCMEA, which houses 
+the Project Management Office (PMO) for the Pre-Employment Card, and covered 
+key topics, such as i) the  design and  evolution of the scheme; ii) regulatory 
+framework and institutional arrangements, which includes the establishment of a 
+dedicated PMO to oversee and manag e the scheme’s implementation;  iii) the 
+development of Pre -Employment Card ecosystem, which includes both public and 
+private sector actors (line ministries/agencies, universities, digital platforms, training 
+providers, job portals, banks, and e-wallet providers); and iv) measuring impact. The 
+following discussion  covered topics such as data protection , risk management  
+(including cross -verification with other government databases  to confirm 
+beneficiary eligibility, such as the population registr y, higher education database, 
+and social protection database), inter-agency coordination, strategies to reach rural 
+beneficiaries with lower digital literacy, and scaling up of existing G2P infrastructure 
+for other relevant public programs . The virtual exchange was chaired by Bappenas  
+(Director for Food and Agriculture) , and attended by representatives from CMEA, 
+MoA, and MoF. 
+• International Experience o n Digitizing Fertilizer Subsidies: Lessons from India and 
+Kenya (Delivered on May 4, 2023) . To support the G overnment of Indonesia in 
+transitioning its fertilizer subsidy scheme  to a digital direct subsidy  to farmers , a 
+hybrid knowledge exchange on international experience in leveraging digital 
+ 
+11 Launched in 2020, the Pre-Employment Card is a government initiative in Indonesia aimed at i mproving the skills 
+and employability of Indonesian workers , particularly those affected by lay -offs during the heights of the COVID -19 
+pandemic mobility restrictions . The program provided eligible participants with access to various online training 
+courses and financial assistance to cover their training expenses. Under the program, participants received a digital 
+training voucher, which could be used to enroll in a wide range of online training programs available on the program 
+platform, which are provide d by public and private sector providers . The financial assistance provided through the 
+scheme was directly transferred to the beneficiary’s bank account or mobile wallet, and typically included a stipend 
+to cover living expenses during the training period , as well as other support such as transportation allowances and 
+internet data packages.  
+ 
+=== PAGE 14 ===
+technology to deliver public support to farmers was org anized. The World Bank 
+delivered a presentation on three schemes, namely  i) India’s Pradhan Mantri Kisan 
+Samman Nidhi scheme, a digital direct cash transfer scheme to augment farm family 
+in income; ii) India’s digit ized fertilizer subsidy scheme; and iii) Kenya’s fertilizer e-
+voucher scheme. Differences in the objective, design, implementation arrangement, 
+and coverage of the schemes were discussed , along with specific challenges faced 
+by each scheme. The importance of having a digital farmers registry was highlighted, 
+as well as data integration and inter-operability which are key to support targeting, 
+beneficiary verification, M&E, and assessment of impacts. In the case of India, the 
+Government of In dia’s Jan Dhan -Aadhaar-Mobile initiative, which links  bank 
+accounts, mobile numbers and the national ID to achieve universal financial 
+inclusion, as well as the soil health cards scheme, are critical enablers to support the 
+rapid scaling up of the direct cash transfer to farmers and digitized fertilizer subsidy. 
+The discussion was chaired by CMEA  (Assistant Deputy for Agribusiness 
+Infrastructure and Facilities) , and  attended by 50 participants from CMEA, MoF, 
+MoA, MoT, Pupuk Indonesia Holding Company, and state-owned banks (BNI, BRI, 
+Bank Mandiri, and BSI). 
+4.3.2 ICARE Digital Agriculture Roundtable Discussions . The ICARE project is  designed to 
+support sustainable and inclusive agriculture value chains in nine selected locations (provinces). 
+The project seeks to achieve this through, among others, the facilitation of value chain 
+partnerships with private sector service providers and large -scale demonstrations of priority 
+climate-smart and digital technologies.   To support the identification of relevant digital 
+agriculture technologies for ICARE, a series of virtual knowledge exchanges between the ICARE 
+PMU, PIUs, and public and private sector partners were organized. 
+• West Java Provincial Government Experience in Promoting Digital Partnerships in the 
+Agriculture Sector (Delivered on January 16, 2023). Jabar Digital Service (JDS) is a 
+digital initiative and platform launched by the West Java Provincial Government , 
+Indonesia. The program aims to provide various digital services and solutions to the 
+residents of West Java province, including those related to agriculture . JDS shared 
+lessons around  the institutional arrangement s and modalities of forming  
+partnerships between the West Java Provincial Government with private sector 
+service providers  to support the dig ital transformation of villages . Th is includes 
+elaboration on  the village identification , partner screening,  and matchmaking 
+processes; determining the scope of partnerships; financing structure; development 
+of MoUs and/or partnership agreements; and monitoring performance and 
+assessing impacts. The follow-up discussion covered topics around role of district 
+and village governments; strategies for farmer technology adoption; and 
+complementary public investments in connectivity infrastructure and digital literacy 
+training for farmers, among others. The session was chaired by the World Bank and 
+attended by 60 participants from MoA (ICARE PMU and nine PIUs, as well as the Data 
+and Information Centre) and CMEA. 
+• ICARE Digital Agriculture Private Sector Roundtable – Round 1 (Delivered on February 
+6, 2023)  and Round 2 ( Delivered on February 13, 2023) . The private sector 
+roundtable aims to facilitate discussion between the ICARE PMU , PIUs, and private 
+sector service providers on the range of digital agriculture solutions available in the 
+market and to identify concrete partnership opportunities between agri -tech 
+=== PAGE 15 ===
+companies and the ICARE p roject. The agri-tech companies were invited to make a 
+pitch to the ICARE project PMU and PIU around the following: i) elaboration of the 
+digital agriculture solution being proposed, including value chain and geographic 
+scope; ii) how each company engages with farmers; iii) impact/benefit to farmers for 
+using the technology;  iv) l essons learned and challenges; and v) p otential 
+collaborations. Pitik (IoT and end-to-end services for poultry sector), Koltiva (end-to-
+end and digital traceability  solutions), and Crowde (digitizing access to capital  for 
+smallholder farmers) participated in the first round , while EdenFarm  (business-to-
+business/B2B e-commerce platform, provision of financial capital), Aria (IoT, drones, 
+and big data solutions), and Sayurbox (B2B and B2C e-commerce) participated in the 
+second round.    The ensuing discussion revolved around , among others,  each 
+company’s customer acquisition strategy and eligibility criteria for farmer partners, 
+strategies to bridge farmer digital literacy gaps, considerations for expansion beyond 
+Java as the majority of ICARE locations are off-Java, and partnership modalities. The 
+sessions were chaired by the World Bank. The first session was attended by 86 
+participants, while the second session was attended by 76 participants. These 
+include ICARE PMU and PIUs, other relevant MoA units, as well as local governments, 
+extension agencies, and farmer groups from selected farmer locations. 
+5. SYNTHESIS REPORT – ELEMENTS OF A STRATEGIC FRAMEWORK FOR THE AGRI -FOOD 
+SYSTEM : TECHNICAL INPUTS TO THE GOVERNMENT OF INDONESIA’S AGRICULTURE 
+VISION 2045.  
+The preparation of Indonesia’s Long -Term National Development Plan (RPJPN) 2025 -2045 presents an 
+opportunity for the Government of Indonesia to define a new vision  and a long -term development 
+framework for Indonesia’s agri-food system. Responding to Bappenas’ request to provide technical inputs 
+for the preparation of the Agriculture Vision 2045 document, the task team delivered an advisory note 
+that brings together key policy messages arising from the different strands of work under this ASA.  
+In line with Indonesia’s ambition to become a high -income country by 2045, and reflecting the multi -
+functional nature of agriculture  in meeting the challenges of rural development, food security and 
+nutrition, and climate change, a proposed formulation for the Agriculture Vision 2045 is as follows: 
+“Indonesia in 2045 has a competitive, innovative and resilient agriculture sector that provides viable 
+and decent work12 opportunities to farmers and other agricultural workers, supports a dynamic agri-
+food system13 that affords healthy diets to all and enhances environmental sustainability.” 
+The note lays out a set of proposed objectives  to operationalize  the vision : i) increase income and 
+resilience of farmers; ii) promote competitiveness and innovation; iii) provide healthy, safe and nutritious 
+and affordable food; iv) promote environmentally sustainability; and v) is resilient to shocks.  
+These objectives relate to key challenges currently being faced. These challenges are: i) farmer incomes 
+are too low; ii) agricultural productivity growth is slowing down; iii) healthy diets are not affordable 
+ 
+12 The International Labour Organization (ILO) defines decent work as “productive work for women and men in conditions of 
+freedom, equity, security and human dignity”. 
+13 FAO defines agri -food systems as encompassing “the entire range of actors, and their interlinked value -adding activities, 
+engaged in the primary production of food and non - food agricultural products, as well as in storage, aggregation, post-harvest 
+handling, transportation, processing, distribution, marketing, disposal and consumption.” 
+=== PAGE 16 ===
+enough; iv) the agri-food system is not sustainable; and v) the agri-food system is increasingly vulnerable 
+to risks and shocks. 
+To tackle these challenges, several policy shifts will need to be embarked upon. These shifts include i) 
+reforming agricultural support to enhance competitiveness ; ii) repurposing input subsidies into  
+investment in agricultural research and extension; iii) diversifying agricultural support towards high-value 
+crops and post-farm activities; iv) adopting policies to support climate-smart agriculture; and v) addressing 
+a broader range of agri-food system vulnerabilities. 
+These recommendations have been presented to  and discussed with  Indonesia’s key agri -food sector 
+stakeholders in a joint policy workshop with Bappenas  on March 21 , 2023 , at the Le Meridien Hotel, 
+Jakarta. The workshop was attended by 45 pa rticipants from 22 institutions, including line 
+ministries/agencies, academia, development partners, NGOs/civil society organizations,  think tanks, as 
+well as professional and private sector associations14.  At the time of the writing of this report, a follow-
+up policy workshop with Bappenas and agri -food sector stakeholders is being planned for end of May 
+2023, following the Government of Indonesia’s formal launch  of the Draft Long -Term National 
+Development Plan 2025-2045 on May 19, 2023. 
+The note has also been shared with high-level government officials including the Minister of National 
+Development Planning, Coordinating Minister of Economic Affairs, Minister of Agriculture, as well as the 
+Minister of Finance in May 2023. 
+ 
+B. ASSESSMENT   
+OUTCOMES  
+The objective of this ASA was to assist the Government of Indonesia to re -orient its agricultural policies 
+and programs with the aim of making Indonesian agri -food system more productive, inclusive and 
+competitive, in the post COVID-19 scenario. Over the two-year lifetime of this ASA,  the World Bank have 
+established working relationships with multiple Government of Indonesia line ministries/agencies , 
+including Bappenas, MoF, CMEA, MoA, and NFA on a number of policy issues: i) re-thinking the country’s 
+food security framework; ii) re -purposing public support for agriculture and food security; as well as iii) 
+leveraging digital agriculture to accelerate the country’s agri-food transformation. 
+Several deliverables under this ASA have been shared and/or presented to high-level government officials, 
+such as the Food Security Briefing Note for President Joko Widodo; technical inputs for Agriculture Vision 
+2045, which have been shared with the Minister  of National Development Planning, Minister of 
+ 
+14 These include Bappenas, Ministry of Trade , Ministry of Agriculture , Ministry of Marine and Fisheries , Ministry of Finance , 
+Coordinating Ministry for Economic Affairs, National Food Agency, National Research and Innovation Agency, Statistics Indonesia, 
+Jember University, Food and Agriculture Organization (FAO),  World Food Program (WFP) , United Nations Development 
+Programme (UNDP), Department of Foreign Affairs and Trade of the Government of Australia (DFAT) , HIVOS, Global Alliance for 
+Improved Nutrition (GAIN), World Resource Institute (WRI), Institute for Development of Economic and Finance (INDEF), Centre 
+for Indonesia Policy Studies (CIPS), Indonesia Economic Agriculture Association (PERHEPI), Partnership for Indonesia Sustainable 
+Agriculture (PISAgro), and Post-Harvest Network for Indonesia Nutrition (JP2GI). 
+ 
+ 
+ 
+=== PAGE 17 ===
+Agriculture, Coordinating Minister of Economic Affairs, and Minister of Finance 15; technical review of 
+Agriculture KUR for the Minister of Agriculture ; and results of the TA to the Ministry of Finance Food 
+Security Task Force, presented to the Vice Minister of Finance.  
+Through this ASA, the World Bank have also supported the Government of Indonesia in facilitating inter-
+ministerial and multi -stakeholder discussions on a number of topics, such as the policy dia logue on 
+Indonesia’s Food Security Framework (with MoF Food Security Task Force), Food System 2030 (with 
+Bappenas), Agriculture Vision 2045 (with Bappenas), fertilizer subsidy reform (with CMEA), and on digital 
+agriculture (with MoA, Bappenas, and West Java Provincial Government). The World Bank also organized 
+several public discussions and roundtables on digital agriculture as part of the Cultivhacktion: Digital 
+Agriculture Hackathon with nine partners and in collaboration with the MoA and West Java Provincial 
+Government. 
+Although no policy change has been recorded yet as a direct result of this ASA as of May 2023, however, 
+the World Bank is still closely supporting the  Government of Indonesia in the development of the 
+Agriculture Vision 2045 and  the fertilizer subsidy reform.  The MoF Food Security Task Force have also 
+indicated its appetite to internally adopt the FAO Monitoring and Analyzing Food and Agricultural Policies 
+(FAO-MAFAP) budget tagging methodology for food security expenditures have requested support to 
+build capacity in its implementation and mainstreaming to other ministries. Results of the work related to 
+digital agriculture ecosystem building is also expected to inform and ICARE project interventions by MoA. 
+As such, going forward it would be good to continue  the different strands of engagement with the 
+Government of Indonesia to continue building awareness, sense of ownership, and capacity to re-orient 
+Indonesia’s agr icultural policies and support programs to increase income and resilience of farmers; 
+promote competitiveness and innovation; provide healthy, safe and nutritious and affordable food; 
+promote environmentally sustainability; and enhance the resilience of th e agri-food system to shocks. 
+Specific potential areas of support may include: i) TA to support the development and elaboration of 
+Indonesia Agriculture Vision 2045 into  medium-term and annual planning and budgeting documents; ii) 
+TA to inform the development of a Medium -term Expenditure Framework (MoF) for agri -food system 
+budget; and iii) TA to support the development of a fertilizer sector reform roadmap. 
+LESSONS LEARNED  
+• Given that the mandate of formulating and implementing agri -food policies and programs in 
+Indonesia sits across  multiple line ministries and agencies , it is important to maintain a good 
+working relationship with key units in Bappenas, CMEA, MoA, NFA, and MoF and be aware of the 
+respective mandates and boundaries. 
+• It is key to be flexible and agile in identifying entry-points and champions to engage on a certain 
+topicand adapt deliverables accordingly depending on client need and arising opportunity.  Just-
+in-time analytical support modalities are very helpful in this regard. However, this could also mean 
+adjusting previously planned deliverables. Several examples include: 
+• The Food Security Note to President Joko Widodo, the Agriculture KUR Review, and 
+Agriculture Vision 2045 started initially as just-in-time requests.  
+• The task team initially worked with the MoF Food Security Task Force  on the fertilizer 
+sector reform. However, it turns out the task force do not have the appropriate mandates 
+to do so. Consequently, the task team began engaging directly with the CMEA, who chairs 
+ 
+15 As per the writing of this report in May 2023, the World Bank have also presented the technical inputs in person 
+to the Minister of National Development Planning and the Minister of Agriculture.  
+=== PAGE 18 ===
+the Fertilizer Task Force in charge of the reform, as well as the MoF Fiscal Policy Agency, 
+who are conducting a feasibility assessment on the direct subsidy to farmers scheme. 
+• The task team repurposed the initially planned technical note on digital farmers’ registry 
+to a technical note on international experience on DBT given that t here w as stronger 
+demand from CMEA to better understand what other countries are doing in this spa ce. 
+This note would still provide a strong  rationale for a digital farmers’ registry , while 
+presenting a concrete use case. 
+• Given that at present there is no specific unit within MoA that is mandated to facilitate 
+the digital transformation of the broader agriculture sector yet (as opposed to digitizing 
+internal MoA systems) , the task team decided to broaden  the stakeholders involved in 
+the digital agriculture dialogue and to tailor based on each clients’ specific need, e.g., 
+digital direct subsidy mechanisms with CMEA, and digital agriculture ecosystem building 
+through ICARE project with MoA. 
+• Although on one hand, it is important to be responsive to client demand for just-in-time requests, 
+ensuring that the messaging remains consistent and coherent across products is critical.  
+• It is critical to have Government of Indonesia’s planning and budgeting timelines in mind when 
+preparing analytical works to increase the likelihood of findings being adopted and incorporated 
+by the Government of Indonesia.  
+• Competing internal Government of Indonesia priorities, institutional restructuring and changes in 
+key staff, and COVID-19 spikes and mobility restrictions (for the latter, particularly during the first 
+half of the ASA lifetime) had led to delays and temporary hiatus in some of the policy engagements 
+with the Government of Indonesia. Hence it is prudent to factor in additional buffer time when 
+planning for activities. 
