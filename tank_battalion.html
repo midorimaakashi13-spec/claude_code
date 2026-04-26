@@ -1,0 +1,809 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>タンクバタリアン</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      background: #111;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+    }
+    canvas { display: block; image-rendering: pixelated; }
+  </style>
+</head>
+<body>
+<canvas id="c"></canvas>
+<script>
+'use strict';
+
+// ── Constants ──────────────────────────────────────────────────────────────
+const CELL = 20;
+const COLS = 26;
+const ROWS = 26;
+const PW   = COLS * CELL;   // 520
+const PH   = ROWS * CELL;   // 520
+const HUD  = 44;
+const CW   = PW;
+const CH   = PH + HUD;
+
+const canvas = document.getElementById('c');
+canvas.width  = CW;
+canvas.height = CH;
+const ctx = canvas.getContext('2d');
+
+const EMPTY = 0, BRICK = 1;
+const UP = 0, RIGHT = 1, DOWN = 2, LEFT = 3;
+const DX = [0, 1, 0, -1];
+const DY = [-1, 0, 1, 0];
+
+// Base (Eagle HQ) position
+const BASE_COL = 12;  // 2 cells wide: cols 12-13
+const BASE_ROW = 24;
+
+// Score by distance index (0=far..9=close)
+const SCORE_TABLE = [30, 50, 100, 150, 200, 300, 500, 800, 1000, 1600];
+
+// ── Stage Map Definitions ──────────────────────────────────────────────────
+// 26 rows × 26 cols, '#'=brick, '.'=empty
+// Rows 22+ kept clear so base protection walls can be added programmatically
+
+const STAGE_MAPS = [
+
+// ── Stage 1: alternating grid ──
+`..........................
+..........................
+..##....##....##....##....
+..##....##....##....##....
+..........................
+..........................
+....##....##....##....##..
+....##....##....##....##..
+..........................
+..........................
+..##....##....##....##....
+..##....##....##....##....
+..........................
+..........................
+....##....##....##....##..
+....##....##....##....##..
+..........................
+..........................
+..##....##....##....##....
+..##....##....##....##....
+..........................
+..........................
+..........................
+..........................
+..........................
+..........................`,
+
+// ── Stage 2: box clusters ──
+`..........................
+..........................
+....####....####....####..
+....#..#....#..#....#..#..
+....#..#....#..#....#..#..
+....####....####....####..
+..........................
+..........................
+..####....####....####....
+..#..#....#..#....#..#....
+..#..#....#..#....#..#....
+..####....####....####....
+..........................
+..........................
+....####....####....####..
+....#..#....#..#....#..#..
+....#..#....#..#....#..#..
+....####....####....####..
+..........................
+..........................
+..........................
+..........................
+..........................
+..........................
+..........................
+..........................`,
+
+// ── Stage 3: open field (no walls) ──
+`..........................
+..........................
+..........................
+..........................
+..........................
+..........................
+..........................
+..........................
+..........................
+..........................
+..........................
+..........................
+..........................
+..........................
+..........................
+..........................
+..........................
+..........................
+..........................
+..........................
+..........................
+..........................
+..........................
+..........................
+..........................
+..........................`,
+
+// ── Stage 4: horizontal corridors ──
+`..........................
+##########################
+#........................#
+########################..
+..........................
+..........................
+..########################
+#........................#
+##########################
+..........................
+..........................
+##########################
+#........................#
+########################..
+..........................
+..........................
+..########################
+#........................#
+##########################
+..........................
+..........................
+..........................
+..........................
+..........................
+..........................
+..........................`,
+
+// ── Stage 5: fortress rooms ──
+`..........................
+..........................
+..########..########......
+..#......#..#......#......
+..#......#..#......#......
+..#......####......#......
+..#................#......
+..########..########......
+..........................
+......########..########..
+......#......#..#......#..
+......#......#..#......#..
+......#......####......#..
+......#................#..
+......########..########..
+..........................
+..........................
+..........................
+..........................
+..........................
+..........................
+..........................
+..........................
+..........................
+..........................
+..........................`,
+
+// ── Stage 6: diagonal blocks ──
+`..........................
+##......................##
+.##......................#
+..##....................##
+...##..................##.
+....##................##..
+.....##..............##...
+......##............##....
+.......##..........##.....
+........##........##......
+.........##......##.......
+..........##....##........
+...........##..##.........
+............####..........
+...........##..##.........
+..........##....##........
+.........##......##.......
+........##........##......
+.......##..........##.....
+......##............##....
+..........................
+..........................
+..........................
+..........................
+..........................
+..........................`,
+
+// ── Stage 7: dense blocks ──
+`..........................
+..........................
+..####..####..####..####..
+..####..####..####..####..
+..........................
+..........................
+####..####..####..####....
+####..####..####..####....
+..........................
+..........................
+..####..####..####..####..
+..####..####..####..####..
+..........................
+..........................
+####..####..####..####....
+####..####..####..####....
+..........................
+..........................
+..####..####..####..####..
+..####..####..####..####..
+..........................
+..........................
+..........................
+..........................
+..........................
+..........................`,
+
+// ── Stage 8: complex maze ──
+`..........................
+######..........######....
+#....#..........#....#....
+#....##########.#....#....
+#.................... #...
+######..........######....
+..........................
+...##....####....##.......
+...##....#..#....##.......
+...##....#..#....##.......
+...##....####....##.......
+...##............##.......
+...##............##.......
+...##....####....##.......
+...##....#..#....##.......
+...##....#..#....##.......
+...##....####....##.......
+...##............##.......
+######..........######....
+#.................... #...
+#....##########.#....#....
+#....#..........#....#....
+######..........######....
+..........................
+..........................
+..........................`,
+];
+
+function parseMap(stageIdx) {
+  const lines = STAGE_MAPS[stageIdx % STAGE_MAPS.length].split('\n');
+  const map = Array.from({length: ROWS}, () => new Uint8Array(COLS));
+  for (let r = 0; r < lines.length && r < ROWS; r++) {
+    for (let c = 0; c < lines[r].length && c < COLS; c++) {
+      if (lines[r][c] === '#') map[r][c] = BRICK;
+    }
+  }
+  // Base protection: U-shape around HQ
+  // Top:  row 22, cols 11..14
+  for (let c = 11; c <= 14; c++) map[22][c] = BRICK;
+  // Sides: row 23, cols 11 and 14
+  map[23][11] = BRICK;
+  map[23][14] = BRICK;
+  // Clear base cell itself (in case a map accidentally placed wall there)
+  map[BASE_ROW][BASE_COL]     = EMPTY;
+  map[BASE_ROW][BASE_COL + 1] = EMPTY;
+  return map;
+}
+
+// ── Tank ───────────────────────────────────────────────────────────────────
+class Tank {
+  constructor(x, y, dir, type) {
+    this.x = x; this.y = y;
+    this.dir = dir;
+    this.type = type;          // 'player' | 'enemy'
+    this.alive = true;
+    this.speed = type === 'player' ? 1.5 : 0.6 + Math.random() * 0.6;
+    this.cooldown = 0;
+    this.cooldownMax = type === 'player' ? 18 : 50 + Math.random() * 80;
+    this.aiTimer = 0;
+    this.spawnFlash = type === 'enemy' ? 50 : 0;
+  }
+
+  get cx() { return this.x + CELL / 2; }
+  get cy() { return this.y + CELL / 2; }
+
+  // Move with grid-axis snapping to allow tight navigation
+  tryMove(nx, ny, map) {
+    if (this.dir === UP || this.dir === DOWN) {
+      nx = Math.round(this.x / CELL) * CELL;
+    } else {
+      ny = Math.round(this.y / CELL) * CELL;
+    }
+    if (!this.blocked(nx, ny, map)) {
+      this.x = nx; this.y = ny;
+      return true;
+    }
+    return false;
+  }
+
+  blocked(x, y, map) {
+    if (x < 0 || y < 0 || x + CELL > PW || y + CELL > PH) return true;
+    const pts = [
+      [x + 1,      y + 1],
+      [x + CELL-2, y + 1],
+      [x + 1,      y + CELL-2],
+      [x + CELL-2, y + CELL-2],
+    ];
+    for (const [px, py] of pts) {
+      const c = Math.floor(px / CELL), r = Math.floor(py / CELL);
+      if (map[r]?.[c] === BRICK) return true;
+    }
+    return false;
+  }
+
+  fire(bullets) {
+    if (this.cooldown > 0) return;
+    if (this.type === 'player') {
+      if (bullets.filter(b => b.owner === 'player' && b.alive).length >= 1) return;
+    }
+    bullets.push(new Bullet(this.cx - 2, this.cy - 2, this.dir, this.type, this));
+    this.cooldown = this.cooldownMax;
+  }
+
+  updatePlayer(map, bullets, keys) {
+    if (this.cooldown > 0) this.cooldown--;
+    if      (keys['ArrowUp']    || keys['w']) { this.dir = UP;    this.tryMove(this.x, this.y - this.speed, map); }
+    else if (keys['ArrowDown']  || keys['s']) { this.dir = DOWN;  this.tryMove(this.x, this.y + this.speed, map); }
+    else if (keys['ArrowLeft']  || keys['a']) { this.dir = LEFT;  this.tryMove(this.x - this.speed, this.y, map); }
+    else if (keys['ArrowRight'] || keys['d']) { this.dir = RIGHT; this.tryMove(this.x + this.speed, this.y, map); }
+    if (keys[' '] || keys['z'] || keys['x']) this.fire(bullets);
+  }
+
+  updateEnemy(map, bullets, player) {
+    if (this.spawnFlash > 0) { this.spawnFlash--; return; }
+    if (this.cooldown > 0) this.cooldown--;
+    if (this.cooldown <= 0 && Math.random() < 0.015) this.fire(bullets);
+
+    this.aiTimer--;
+    const moved = this.tryMove(
+      this.x + DX[this.dir] * this.speed,
+      this.y + DY[this.dir] * this.speed,
+      map
+    );
+    if (!moved || this.aiTimer <= 0) {
+      this.aiTimer = 20 + Math.floor(Math.random() * 80);
+      const r = Math.random();
+      if (r < 0.35 && player?.alive) {
+        const dx = player.cx - this.cx, dy = player.cy - this.cy;
+        this.dir = Math.abs(dx) > Math.abs(dy) ? (dx > 0 ? RIGHT : LEFT) : (dy > 0 ? DOWN : UP);
+      } else if (r < 0.55) {
+        // Move toward base
+        const dx = BASE_COL * CELL - this.cx, dy = BASE_ROW * CELL - this.cy;
+        this.dir = Math.abs(dx) > Math.abs(dy) ? (dx > 0 ? RIGHT : LEFT) : (dy > 0 ? DOWN : UP);
+      } else {
+        this.dir = Math.floor(Math.random() * 4);
+      }
+    }
+  }
+
+  draw() {
+    if (!this.alive) return;
+    if (this.spawnFlash > 0 && Math.floor(this.spawnFlash / 5) % 2 === 1) return;
+    const x = Math.round(this.x), y = Math.round(this.y);
+    const col  = this.type === 'player' ? '#e8e800' : '#40c0ff';
+    const dark = this.type === 'player' ? '#808000' : '#1060a0';
+
+    // Treads
+    ctx.fillStyle = dark;
+    ctx.fillRect(x,          y + 3, 3,      CELL - 6);
+    ctx.fillRect(x + CELL-3, y + 3, 3,      CELL - 6);
+    // Body
+    ctx.fillStyle = col;
+    ctx.fillRect(x + 3, y + 3, CELL - 6, CELL - 6);
+    // Barrel
+    const bl = 8, bw = 3;
+    switch (this.dir) {
+      case UP:    ctx.fillRect(x + CELL/2-1, y,          bw, bl); break;
+      case DOWN:  ctx.fillRect(x + CELL/2-1, y+CELL-bl,  bw, bl); break;
+      case LEFT:  ctx.fillRect(x,            y+CELL/2-1, bl, bw); break;
+      case RIGHT: ctx.fillRect(x + CELL-bl,  y+CELL/2-1, bl, bw); break;
+    }
+  }
+}
+
+// ── Bullet ─────────────────────────────────────────────────────────────────
+class Bullet {
+  constructor(x, y, dir, owner, shooter) {
+    this.x = x; this.y = y;
+    this.dir = dir;
+    this.owner = owner;    // 'player' | 'enemy'
+    this.shooter = shooter;
+    this.speed = 5;
+    this.alive = true;
+    this.sz = 4;
+  }
+
+  update(map, tanks, gs) {
+    if (!this.alive) return;
+    this.x += DX[this.dir] * this.speed;
+    this.y += DY[this.dir] * this.speed;
+
+    // Out of bounds
+    if (this.x < 0 || this.y < 0 || this.x + this.sz > PW || this.y + this.sz > PH) {
+      this.alive = false; return;
+    }
+
+    // Brick wall hit → destroy brick
+    const tc = Math.floor((this.x + this.sz/2) / CELL);
+    const tr = Math.floor((this.y + this.sz/2) / CELL);
+    if (tr >= 0 && tr < ROWS && tc >= 0 && tc < COLS && map[tr][tc] === BRICK) {
+      map[tr][tc] = EMPTY;
+      this.alive = false;
+      gs.addParticle(this.x + this.sz/2, this.y + this.sz/2, '#c46000', 5);
+      return;
+    }
+
+    // Base hit
+    const bx = BASE_COL * CELL, by = BASE_ROW * CELL;
+    if (this.x + this.sz > bx && this.x < bx + CELL * 2 &&
+        this.y + this.sz > by && this.y < by + CELL) {
+      this.alive = false;
+      gs.baseAlive = false;
+      gs.addParticle(bx + CELL, by + CELL/2, '#ff4400', 24);
+      return;
+    }
+
+    // Tank hit
+    for (const t of tanks) {
+      if (!t.alive) continue;
+      if (this.owner === 'player' && t.type === 'player') continue;
+      if (this.owner === 'enemy'  && t.type === 'enemy')  continue;
+      if (this.x + this.sz > t.x && this.x < t.x + CELL &&
+          this.y + this.sz > t.y && this.y < t.y + CELL) {
+        t.alive = false;
+        this.alive = false;
+        if (t.type === 'enemy') {
+          const dist = Math.hypot(this.shooter.cx - t.cx, this.shooter.cy - t.cy);
+          const maxD = Math.hypot(PW, PH);
+          const idx  = Math.max(0, Math.min(9, Math.floor((1 - dist / maxD) * 10)));
+          gs.addScore(SCORE_TABLE[idx], t.cx, t.cy);
+          gs.addParticle(t.cx, t.cy, '#40c0ff', 12);
+        } else {
+          gs.addParticle(t.cx, t.cy, '#e8e800', 15);
+          gs.playerHit();
+        }
+        return;
+      }
+    }
+
+    // Bullet vs bullet (cancel)
+    for (const ob of gs.bullets) {
+      if (ob === this || !ob.alive || ob.owner === this.owner) continue;
+      if (Math.abs(this.x - ob.x) < this.sz * 2 && Math.abs(this.y - ob.y) < this.sz * 2) {
+        this.alive = false; ob.alive = false; return;
+      }
+    }
+  }
+
+  draw() {
+    if (!this.alive) return;
+    ctx.fillStyle = this.owner === 'player' ? '#ffff80' : '#ff8040';
+    ctx.fillRect(Math.round(this.x), Math.round(this.y), this.sz, this.sz);
+  }
+}
+
+// ── Game State Object ──────────────────────────────────────────────────────
+const gs = {
+  state: 'title',   // title | playing | respawning | stageClear | dying | gameOver
+  stage: 0,
+  score: 0,
+  hiScore: 0,
+  lives: 3,
+  extraLifeGiven: false,
+  map: null,
+  player: null,
+  enemies: [],
+  bullets: [],
+  particles: [],
+  popups: [],
+  enemiesLeft: 0,
+  baseAlive: true,
+  spawnTimer: 0,
+  stateTimer: 0,
+  keys: {},
+
+  init() {
+    this.stage = 0;
+    this.score = 0;
+    this.lives = 3;
+    this.extraLifeGiven = false;
+  },
+
+  startStage() {
+    this.map = parseMap(this.stage);
+    this.player = new Tank(9 * CELL, 22 * CELL, UP, 'player');
+    this.enemies = [];
+    this.bullets = [];
+    this.particles = [];
+    this.popups = [];
+    this.enemiesLeft = 20;
+    this.baseAlive = true;
+    this.spawnTimer = 0;
+    this.stateTimer = 0;
+    this.state = 'playing';
+    this.spawnEnemy(); this.spawnEnemy();
+  },
+
+  spawnEnemy() {
+    if (this.enemiesLeft <= 0) return;
+    if (this.enemies.filter(e => e.alive).length >= 4) return;
+    const cols = [1, 12, 23].sort(() => Math.random() - 0.5);
+    for (const col of cols) {
+      const ex = col * CELL;
+      const blocked = [...this.enemies, this.player].some(
+        t => t?.alive && Math.abs(t.x - ex) < CELL * 2 && t.y < CELL * 3
+      );
+      if (!blocked) {
+        this.enemies.push(new Tank(ex, 0, DOWN, 'enemy'));
+        this.enemiesLeft--;
+        return;
+      }
+    }
+  },
+
+  addScore(pts, x, y) {
+    this.score += pts;
+    if (this.score > this.hiScore) this.hiScore = this.score;
+    this.popups.push({ x, y, pts, life: 60 });
+    if (!this.extraLifeGiven && this.score >= 20000) {
+      this.extraLifeGiven = true;
+      this.lives = Math.min(this.lives + 1, 9);
+    }
+  },
+
+  addParticle(x, y, color, n) {
+    for (let i = 0; i < n; i++) {
+      const a = Math.random() * Math.PI * 2, s = 1 + Math.random() * 3;
+      this.particles.push({ x, y, vx: Math.cos(a)*s, vy: Math.sin(a)*s, life: 25 + Math.random()*15, color });
+    }
+  },
+
+  playerHit() {
+    this.lives = Math.max(0, this.lives - 1);
+    if (this.state !== 'playing') return;
+    if (this.lives > 0) {
+      this.stateTimer = 90;
+      this.state = 'respawning';
+    } else {
+      this.stateTimer = 150;
+      this.state = 'dying';
+    }
+  },
+
+  update() {
+    if (this.state === 'title' || this.state === 'gameOver') return;
+
+    if (this.state === 'stageClear') {
+      if (--this.stateTimer <= 0) { this.stage++; this.startStage(); }
+      return;
+    }
+    if (this.state === 'dying') {
+      if (--this.stateTimer <= 0) this.state = 'gameOver';
+      return;
+    }
+    if (this.state === 'respawning') {
+      if (--this.stateTimer <= 0) {
+        this.player = new Tank(9 * CELL, 22 * CELL, UP, 'player');
+        this.state = 'playing';
+      }
+    }
+
+    // Base destroyed
+    if (!this.baseAlive && this.state !== 'dying') {
+      this.stateTimer = 150; this.state = 'dying'; return;
+    }
+
+    // Spawn
+    if (++this.spawnTimer >= 90) { this.spawnTimer = 0; this.spawnEnemy(); }
+
+    // Update tanks
+    if (this.player?.alive) this.player.updatePlayer(this.map, this.bullets, this.keys);
+    for (const e of this.enemies) if (e.alive) e.updateEnemy(this.map, this.bullets, this.player);
+    this.enemies = this.enemies.filter(e => e.alive);
+
+    // Update bullets
+    const allTanks = [...this.enemies, ...(this.player ? [this.player] : [])];
+    for (const b of this.bullets) b.update(this.map, allTanks, this);
+    this.bullets = this.bullets.filter(b => b.alive);
+
+    // Particles & popups
+    for (const p of this.particles) { p.x += p.vx; p.y += p.vy; p.life--; }
+    this.particles = this.particles.filter(p => p.life > 0);
+    for (const p of this.popups) { p.y -= 0.5; p.life--; }
+    this.popups = this.popups.filter(p => p.life > 0);
+
+    // Stage clear
+    if (this.state === 'playing' && this.enemiesLeft <= 0 && this.enemies.length === 0) {
+      this.stateTimer = 120; this.state = 'stageClear';
+    }
+  },
+};
+
+// ── Drawing ────────────────────────────────────────────────────────────────
+function drawBrick(x, y) {
+  ctx.fillStyle = '#c46000';
+  ctx.fillRect(x, y, CELL, CELL);
+  ctx.fillStyle = '#7a3c00';
+  ctx.fillRect(x,          y + CELL/2 - 1, CELL,   2);
+  ctx.fillRect(x + CELL/2, y,              1,       CELL/2 - 1);
+  ctx.fillRect(x,          y + CELL/2 + 1, CELL/2,  1);
+}
+
+function drawBase(alive) {
+  const x = BASE_COL * CELL, y = BASE_ROW * CELL;
+  if (alive) {
+    ctx.fillStyle = '#004400'; ctx.fillRect(x, y, CELL*2, CELL);
+    ctx.fillStyle = '#00cc00';
+    ctx.fillRect(x+2,      y+2,  CELL*2-4, 4);
+    ctx.fillRect(x+2,      y+CELL-6, CELL*2-4, 4);
+    ctx.fillStyle = '#ffcc00';
+    ctx.fillRect(x+CELL-3, y+2,  6, CELL-4);
+  } else {
+    ctx.fillStyle = '#440000'; ctx.fillRect(x, y, CELL*2, CELL);
+    ctx.fillStyle = '#cc2200';
+    ctx.fillRect(x+2, y+2, CELL*2-4, CELL-4);
+    ctx.fillStyle = '#ff8800';
+    ctx.fillRect(x+CELL-3, y+4, 6, CELL-8);
+  }
+}
+
+function drawField() {
+  ctx.fillStyle = '#000';
+  ctx.fillRect(0, 0, PW, PH);
+  for (let r = 0; r < ROWS; r++)
+    for (let c = 0; c < COLS; c++)
+      if (gs.map[r][c] === BRICK) drawBrick(c * CELL, r * CELL);
+  drawBase(gs.baseAlive);
+}
+
+function drawHUD() {
+  const y = PH;
+  ctx.fillStyle = '#111';
+  ctx.fillRect(0, y, CW, HUD);
+
+  ctx.fillStyle = '#fff';
+  ctx.font = 'bold 13px monospace';
+  ctx.textBaseline = 'top';
+  ctx.textAlign = 'left';
+  ctx.fillText(`SCORE  ${String(gs.score).padStart(6,'0')}`, 4, y + 4);
+  ctx.fillText(`HI     ${String(gs.hiScore).padStart(6,'0')}`, 4, y + 22);
+
+  ctx.fillText(`STAGE ${gs.stage + 1}`, 220, y + 4);
+  const rem = gs.enemiesLeft + gs.enemies.length;
+  ctx.fillText(`ENEMY  ${String(rem).padStart(2,'0')}`, 220, y + 22);
+
+  ctx.fillText('TANK', 380, y + 4);
+  for (let i = 0; i < gs.lives; i++) {
+    ctx.fillStyle = '#e8e800';
+    ctx.fillRect(380 + i * 16, y + 22, 12, 12);
+  }
+}
+
+function drawParticles() {
+  for (const p of gs.particles) {
+    ctx.globalAlpha = Math.max(0, p.life / 40);
+    ctx.fillStyle = p.color;
+    ctx.fillRect(Math.round(p.x - 2), Math.round(p.y - 2), 4, 4);
+  }
+  ctx.globalAlpha = 1;
+  ctx.font = 'bold 10px monospace';
+  ctx.textAlign = 'center';
+  ctx.textBaseline = 'middle';
+  for (const p of gs.popups) {
+    ctx.globalAlpha = Math.max(0, p.life / 60);
+    ctx.fillStyle = '#ffff00';
+    ctx.fillText(String(p.pts), p.x, p.y);
+  }
+  ctx.globalAlpha = 1;
+}
+
+function drawTitle() {
+  ctx.fillStyle = '#000';
+  ctx.fillRect(0, 0, CW, CH);
+
+  ctx.textAlign = 'center';
+  ctx.textBaseline = 'middle';
+
+  ctx.fillStyle = '#ffff00';
+  ctx.font = 'bold 30px monospace';
+  ctx.fillText('タンクバタリアン', CW/2, CH/2 - 120);
+
+  ctx.fillStyle = '#40c8ff';
+  ctx.font = 'bold 16px monospace';
+  ctx.fillText('TANK  BATTALION', CW/2, CH/2 - 82);
+
+  ctx.fillStyle = '#666';
+  ctx.font = '11px monospace';
+  ctx.fillText('© 1980  NAMCO', CW/2, CH/2 - 54);
+
+  ctx.fillStyle = '#ccc';
+  ctx.font = '12px monospace';
+  ctx.fillText('[ ↑ ↓ ← → ]  移動', CW/2, CH/2 + 10);
+  ctx.fillText('[ Space / Z ]  射撃', CW/2, CH/2 + 32);
+
+  ctx.fillStyle = '#888';
+  ctx.font = '11px monospace';
+  ctx.fillText('基地(HQ)を守れ！敵戦車20台を全滅させよ', CW/2, CH/2 + 60);
+  ctx.fillText('接近して正面から撃つほど高得点！', CW/2, CH/2 + 78);
+  ctx.fillText('20000点でタンク1UPあり', CW/2, CH/2 + 96);
+
+  if (Math.floor(Date.now() / 500) % 2 === 0) {
+    ctx.fillStyle = '#ff8800';
+    ctx.font = 'bold 14px monospace';
+    ctx.fillText('PRESS  ENTER  TO  START', CW/2, CH/2 + 130);
+  }
+  ctx.textAlign = 'left';
+}
+
+function drawOverlay(line1, line2, color) {
+  ctx.fillStyle = 'rgba(0,0,0,0.72)';
+  ctx.fillRect(0, 0, CW, CH);
+  ctx.textAlign = 'center';
+  ctx.textBaseline = 'middle';
+  ctx.fillStyle = color;
+  ctx.font = 'bold 38px monospace';
+  ctx.fillText(line1, CW/2, CH/2 - 20);
+  if (line2) {
+    ctx.fillStyle = '#fff';
+    ctx.font = '14px monospace';
+    ctx.fillText(line2, CW/2, CH/2 + 26);
+  }
+  ctx.textAlign = 'left';
+}
+
+function render() {
+  ctx.fillStyle = '#000';
+  ctx.fillRect(0, 0, CW, CH);
+
+  if (gs.state === 'title') { drawTitle(); return; }
+
+  drawField();
+  if (gs.player?.alive) gs.player.draw();
+  for (const e of gs.enemies) e.draw();
+  for (const b of gs.bullets) b.draw();
+  drawParticles();
+  drawHUD();
+
+  if (gs.state === 'stageClear') drawOverlay('STAGE  CLEAR !', null, '#00ff88');
+  if (gs.state === 'dying' || gs.state === 'gameOver') {
+    const line2 = gs.state === 'gameOver'
+      ? `SCORE: ${gs.score}   [ENTER to restart]`
+      : null;
+    drawOverlay('GAME  OVER', line2, '#ff3030');
+  }
+}
+
+// ── Input ──────────────────────────────────────────────────────────────────
+window.addEventListener('keydown', e => {
+  gs.keys[e.key] = true;
+  if ([' ','ArrowUp','ArrowDown','ArrowLeft','ArrowRight'].includes(e.key)) e.preventDefault();
+  if (e.key === 'Enter') {
+    if (gs.state === 'title'    ) { gs.init(); gs.startStage(); }
+    if (gs.state === 'gameOver' ) { gs.init(); gs.startStage(); }
+  }
+});
+window.addEventListener('keyup', e => { gs.keys[e.key] = false; });
+
+// ── Main Loop ──────────────────────────────────────────────────────────────
+(function loop() {
+  gs.update();
+  render();
+  requestAnimationFrame(loop);
+})();
+</script>
+</body>
+</html>
